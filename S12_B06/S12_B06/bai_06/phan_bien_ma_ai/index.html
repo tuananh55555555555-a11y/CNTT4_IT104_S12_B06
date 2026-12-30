@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mũ Xinh Đi Học - Mũ bảo hiểm cho sinh viên</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">Mũ Xinh Đi Học</a>
+      <button class="menu-button" type="button">Menu</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#san-pham">Mũ bảo hiểm</a></li>
+          <li><a href="#cua-hang">Cửa hàng</a></li>
+          <li><a href="#doi-tra">Đổi trả</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (0)</a>
+    </header>
+    <main>
+      <h1>Mũ bảo hiểm nhẹ, đẹp cho sinh viên đi học</h1>
+      <p class="intro">Mũ nhẹ, có đủ cỡ S, M, L. Thử mũ miễn phí tại quầy, giao trong ngày quanh trường.</p>
+      <div class="page-layout">
+        <aside class="filter-panel">
+          <form class="filter-form" action="/loc-mu" method="get">
+            <h2>Lọc sản phẩm</h2>
+            <p class="filter-title">Kiểu mũ</p>
+            <div class="filter-option">
+              <input type="checkbox" id="kieu-nua-dau" name="kieu" value="nua-dau">
+              <label for="kieu-nua-dau">Mũ nửa đầu</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="kieu-co-kinh" name="kieu" value="co-kinh">
+              <label for="kieu-co-kinh">Mũ có kính</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="kieu-phu-kien" name="kieu" value="phu-kien">
+              <label for="kieu-phu-kien">Phụ kiện</label>
+            </div>
+            <p class="filter-title">Cỡ mũ</p>
+            <div class="filter-option">
+              <input type="radio" id="co-s" name="co" value="s">
+              <label for="co-s">Cỡ S (vòng đầu 53 đến 54 cm)</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" id="co-m" name="co" value="m">
+              <label for="co-m">Cỡ M (vòng đầu 55 đến 56 cm)</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" id="co-l" name="co" value="l">
+              <label for="co-l">Cỡ L (vòng đầu 57 đến 58 cm)</label>
+            </div>
+            <p class="filter-actions"><button type="submit">Lọc</button></p>
+          </form>
+        </aside>
+        <section class="products" id="san-pham">
+          <h2>Mũ bán chạy</h2>
+          <div class="product-grid">
+            <article class="product-card">
+              <img src="images/mu-nua-dau-kem.png" alt="Mũ bảo hiểm nửa đầu màu kem, quai màu nâu" width="480" height="360">
+              <h3 class="product-name">Mũ nửa đầu màu kem</h3>
+              <p class="product-price">189.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx01">Thêm vào giỏ</a>
+            </article>
+            <article class="product-card">
+              <img src="images/mu-nua-dau-xanh-reu.png" alt="Mũ bảo hiểm nửa đầu màu xanh rêu, quai màu xanh đậm" width="480" height="360">
+              <h3 class="product-name">Mũ nửa đầu xanh rêu</h3>
+              <p class="product-price">189.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx02">Thêm vào giỏ</a>
+            </article>
+            <article class="product-card">
+              <img src="images/mu-co-kinh-hong.png" alt="Mũ bảo hiểm màu hồng có kính chắn gió màu xanh nhạt" width="480" height="360">
+              <h3 class="product-name">Mũ có kính màu hồng</h3>
+              <p class="product-price">249.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx03">Thêm vào giỏ</a>
+            </article>
+            <article class="product-card">
+              <img src="images/mu-vanh-nho-vang.png" alt="Mũ bảo hiểm nửa đầu màu vàng nghệ, vành nhỏ" width="480" height="360">
+              <h3 class="product-name">Mũ vành nhỏ vàng nghệ</h3>
+              <p class="product-price">169.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx04">Thêm vào giỏ</a>
+            </article>
+            <article class="product-card">
+              <img src="images/ao-trum-mu.png" alt="Áo trùm mũ bảo hiểm bằng vải dù màu xanh than" width="480" height="360">
+              <h3 class="product-name">Áo trùm mũ chống mưa</h3>
+              <p class="product-price">49.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx05">Thêm vào giỏ</a>
+            </article>
+            <article class="product-card">
+              <img src="images/gang-tay-chong-nang.png" alt="Đôi găng tay chống nắng màu đen" width="480" height="360">
+              <h3 class="product-name">Găng tay chống nắng</h3>
+              <p class="product-price">59.000 đồng</p>
+              <a class="add-link" href="https://example.com/gio-hang?ma=mx06">Thêm vào giỏ</a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <section class="footer-col" id="cua-hang">
+          <h2>Cửa hàng</h2>
+          <p>Ki-ốt số 5, dãy hàng trước cổng phụ của trường. Mở từ 7 giờ đến 20 giờ.</p>
+        </section>
+        <section class="footer-col" id="doi-tra">
+          <h2>Đổi trả</h2>
+          <p>Đổi cỡ miễn phí trong 7 ngày khi mũ còn nguyên tem.</p>
+        </section>
+        <section class="footer-col" id="lien-he">
+          <h2>Liên hệ</h2>
+          <p>Điện thoại: 0978 246 135</p>
+        </section>
+      </div>
+      <p class="copyright">Giá đã gồm thuế. Ảnh sản phẩm chỉ để minh họa.</p>
+    </footer>
+  </body>
+</html>
