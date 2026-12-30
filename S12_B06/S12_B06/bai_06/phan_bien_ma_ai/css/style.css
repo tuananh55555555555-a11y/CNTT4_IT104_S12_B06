@@ -62,7 +62,6 @@ img {
 
 .main-nav a {
   display: block;
-  min-height: 44px;
   padding: 10px 12px;
   border-radius: 6px;
   font-weight: 700;
@@ -130,7 +129,7 @@ main {
 .add-link {
   display: block;
   min-height: 44px;
-  padding: 9px 10px;
+  padding: 10px 10px;
   border-radius: 6px;
   font-size: 1rem;
   font-weight: 700;
@@ -212,7 +211,6 @@ main {
 
   .products {
     flex: 1;
-    min-width: 0;
   }
 
   .product-card {
