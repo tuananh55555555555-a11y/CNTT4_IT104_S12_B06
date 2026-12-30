@@ -72,7 +72,6 @@ img {
 
 .cart-link {
   display: block;
-  min-height: 44px;
   padding: 10px 16px;
   border-radius: 6px;
   font-weight: 700;
@@ -128,7 +127,6 @@ main {
 
 .add-link {
   display: block;
-  min-height: 44px;
   padding: 10px 10px;
   border-radius: 6px;
   font-size: 1rem;
