@@ -30,7 +30,7 @@ img {
   height: auto;
 }
 
-/* Phần đầu trang: điện thoại xếp dọc, có nút Menu để mở danh sách */
+/* Phần đầu trang: điện thoại xếp dọc, bốn liên kết luôn hiện */
 .site-header {
   display: flex;
   flex-direction: column;
@@ -47,18 +47,8 @@ img {
   color: #2e6b3f;
 }
 
-.menu-button {
-  display: block;
-  padding: 8px 14px;
-  border: 1px solid #c9b8a6;
-  border-radius: 8px;
-  font-weight: 700;
-  color: #3d2c1e;
-  background-color: #ffffff;
-}
-
 .main-nav {
-  display: none;
+  display: block;
 }
 
 .main-nav ul {
@@ -72,6 +62,7 @@ img {
 
 .main-nav a {
   display: block;
+  min-height: 44px;
   padding: 10px 12px;
   border-radius: 6px;
   font-weight: 700;
@@ -82,6 +73,7 @@ img {
 
 .cart-link {
   display: block;
+  min-height: 44px;
   padding: 10px 16px;
   border-radius: 6px;
   font-weight: 700;
@@ -137,10 +129,12 @@ main {
 
 .add-link {
   display: block;
-  padding: 4px 10px;
+  min-height: 44px;
+  padding: 9px 10px;
   border-radius: 6px;
-  font-size: 0.875rem;
+  font-size: 1rem;
   font-weight: 700;
+  line-height: 1.6;
   text-align: center;
   text-decoration: none;
   color: #ffffff;
@@ -182,18 +176,6 @@ main {
 
 /* Máy tính bảng: từ 768 px */
 @media (min-width: 768px) {
-  .main-nav {
-    display: block;
-  }
-
-  .menu-button {
-    display: none;
-  }
-
-  .filter-panel {
-    display: block;
-  }
-
   main {
     padding: 24px 32px;
   }
@@ -224,11 +206,13 @@ main {
   }
 
   .filter-panel {
+    display: block;
     flex: 0 0 220px;
   }
 
   .products {
     flex: 1;
+    min-width: 0;
   }
 
   .product-card {
